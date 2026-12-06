@@ -32,7 +32,7 @@
 
 Hey, I'm **Ameen**. CS grad from Sousse, Tunisia. I work on two things: **securing systems** and **building the apps that run on them**.
 
-On the security side, I've been digging into Windows internals, Linux hardening and web vulnerabilities, and I interned at **Skyline** doing security work. On the dev side, I build full-stack apps with Angular, NestJS and React, and I interned at **Tic GEEK** as a full-stack developer.
+On the security side, I've been digging into Windows internals, Linux hardening and web vulnerabilities. On the dev side, I build full-stack apps with Angular, NestJS and React, and I've interned at **Tic GEEK** and **Skyline**.
 
 ### ▸ Things I've built
 
