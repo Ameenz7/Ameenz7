@@ -15,13 +15,6 @@ Hey, I'm **Ameen**. CS grad from Sousse, Tunisia. I work on two things: **securi
 
 On the security side, I've been digging into Windows internals, Linux hardening and web vulnerabilities, and I interned at **Skyline** doing security work. On the dev side, I build full-stack apps with Angular, NestJS and React, and I interned at **Tic GEEK** as a full-stack developer.
 
-### ▸ Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ameenz7/Ameenz7/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Ameenz7/Ameenz7/output/snake-light.svg" alt="Contribution graph" width="100%">
-</picture>
-
 ### ▸ Things I've built
 
 | Project | What it is | Stack |
