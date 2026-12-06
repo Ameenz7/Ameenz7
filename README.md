@@ -1,7 +1,36 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <img src="light_mode.svg" alt="Ameen Zayani — neofetch" width="100%">
-</picture>
+```text
+                                                           ameen@sousse ───────────────────────────────────────
+                                                           OS: .......................................... Linux
+                                                           Role: .................... Cybersecurity, Full-stack
+                                                           Degree: ..................... B.Sc. Computer Science
+                                                           School: ................... ISITCOM, Univ. of Sousse
+                      ,::::,:::,,,,,                       Experience: ...................... Skyline, Tic GEEK
+                :;;;:,,,,....,,,,,,,,,,,,,
+         ;::;;--;,.....,,,.....,,,,,,,,,..,,,              Languages.Programming: .... TypeScript, Python, Java
+      ::::,.............,....,,,:,,,,,,,,,...,,            Languages.Scripting: .............. Bash, PowerShell
+    ;-;:;;,,.............,..,,,,,,,,,,,,.......,           Languages.Real: ............ Arabic, English, French
+   ;=:-;=;.:;.,...:~;.......,,,,,,,,,...........
+   ;;:-~=-:,.:,,,,,,,..-;;,,.........,,....,,,...          Stack.Web: .................. Angular, NestJS, React
+    ,,:~-;;,....,,,.,;=*oOc-:,.,,:;+xoOo*,,.:,.....,,,     Stack.Data: .................... PostgreSQL, MongoDB
+   ;:-;,;::....::.,:;~*x0#Oc+~-o###Oo#%#o*............     Security.Tools: ........... Nmap, Burp Suite, Splunk
+   ;;;-;,,..,--:,;-:,:*O0#%0c+cO%#0xOOO#O;............     Security.Frameworks: ............ MITRE ATT&CK, NIST
+      ::;;,,+ooc+xc*cO##%#0xxc**%%OO0##0ox~..........
+          +O000000#%%%%#Oxx++~~-=Ox00OO00Oo=,..... .       — Contributions ────────────────────────────────────
+         x#0xOox#%##Ooc*+~-;~-:::-O0####00Oo*,.....        ······■············································■
+           ~;,;=+xx+~~==;;;;;:::,.=O0#%###0Ooc;...         ····················································
+           ;;;:;::-~;,,;;;:,,.:,.,;o0###%##0Oxc-           ··················■·········■·······················
+             cc*c~,,.......,,....-*O###%%###0Oox+          ··················■···▪·····························
+             ;:,,.............,~*xo00###%#####00Oo+        ▪····················■·▪····························
+             :,,............;*oO00######%#%%%######0xc~.   ····················································
+             :;,,........  -*xO0#####%%%%%%%%%%%%%%O=~..   ▪·················································■·
+               ......       OOooO####%%%%%%%%%%O*~:.....   Last year: ........................ 73 contributions
+                          ..;0##0OO00%%#Ooc=-:..........
+                                                           — Contact ──────────────────────────────────────────
+                                                           Email: ..................... zayaniamine39@gmail.com
+                                                           LinkedIn: ............................. ameen-zayani
+                                                           Website: ................................ ameenz7.me
+                                                           Location: .......................... Sousse, Tunisia
+```
 
 <p align="center">
   <a href="https://ameenz7.me"><img src="https://img.shields.io/badge/ameenz7.me-0d1117?style=flat-square&logo=googlechrome&logoColor=e3b341" alt="Website"></a>
