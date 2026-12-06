@@ -1,6 +1,35 @@
-<p align="center">
-  <img src="assets/neofetch.svg" alt="Ameen Zayani — neofetch" width="100%">
-</p>
+```text
+                   ,,,,,..       ..
+             ..:;::,.,,,,..       ....
+   ;;:    .,::::,,..,,,,.           ..,.
+~;;~  .,::;::,:,::,,,,,..           ..,:,
+:~~+   .,::,,.  .:::,,,             ..,::,.
++=!-  : ...., ; .,:,.                 ...,,.                 ameen@sousse
+ilu= , ,    .   . =+~            :        ::                 ────────────
++vr=;     .    :;rCJQti:      :CXOaXu     ::, .              role   Cybersecurity · Full-stack dev
+~!i~:    ,     ;rtZQhQYv!=ljXYqUQm#wYJ. ,,. .,,.:,           edu    B.Sc. Computer Science, ISITCOM
+l-=-    .,~  ;;=!xtZhaZjzrtw*mdXXhM#Zf .::,..  ,,,           exp    Skyline · Tic GEEK
+zl:     ::  i~: ~zYZbqq0CJCm#poXppaqbc  .,,,,,::.
+i+==:  uffirtxrrtOhqqqdaYXJ0WWYXkdqdOJx  .,,,,:,.            langs  TypeScript · Python · Bash · Java
+ -~+= uOXXUUX0kqmM*wwkZJCjLzhbaw*pbaba0z~  :,                web    Angular · NestJS · React · Node
+     Lhaakaodw*#MMqkOJfxx!+~lX0bbqmpdhaZt~ .,.               data   PostgreSQL · Docker · Linux
+    0hakhX0dwmqao0ZUvv+il~:::iokqw*qdbhoYfi .                sec    Nmap · Burp · Splunk · ATT&CK
+    Yafvjf0bpQOOjnccci;=+; :  xkbqqmmqbaZUfc
+      ~   -=nj!-+iv!-~~=~,::  -Ybdww*mwboZCji                loc    Sousse, Tunisia
+      +!::  -i~-: ;-; :        Jbqqmmm*mdaXUfi               site   ameenz7.me
+        UzJU+:              .:jQhpqwmm*mmdoOXCu
+        jc-=+        ..,,,, -nJZkdppwmmmmwphaQOUv:           ███ ███ ███ ███ ███ ███
+        --   .  .  ...,,, ifYQQoakqqwmm***wpdbkaQZnc:,..
+:        -     .....,,,, !Joabpqppwmmm*###*wwwwqpkj!.,,,,,
+:        ;    ..,,,,.   uuXobpqw*#*##MMM#MM#M#*on,.,,.,,,,
+:,       ;  ..,:,.      zhYYQbqmm**M*##MMMMbXu:.,,..,,,,,,
+::,                      awk0apww*MM#bOCu= ..,,,....,,,,,,
+:::,,                 .;  ;irvcccl~ ...,,,,.,,.....,,,,,,,
+::::::           .,:.,;.   ..,,,,,,,,,,.,,.....,,,,,,,,,,,
+::,,,,     ,   .:::,.:,    ...,,,,,,..,.....,,,,,,,,,,,,,,
+   ,   ,:    .::::, .  ..  .,,,,,,,,.....,,,,,,.,,,,,,,,.,
+ ,       ,, ,::::.  ...,.  .,,,..,.....,,,,,,,,,,,,,,,,,,,
+```
 
 <p align="center">
   <a href="https://ameenz7.me"><img src="https://img.shields.io/badge/ameenz7.me-0d1117?style=flat-square&logo=googlechrome&logoColor=e3b341" alt="Website"></a>
