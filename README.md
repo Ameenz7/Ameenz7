@@ -1,34 +1,61 @@
 ```text
-                   ,,,,,..       ..
-             ..:;::,.,,,,..       ....
-   ;;:    .,::::,,..,,,,.           ..,.
-~;;~  .,::;::,:,::,,,,,..           ..,:,
-:~~+   .,::,,.  .:::,,,             ..,::,.
-+=!-  : ...., ; .,:,.                 ...,,.                 ameen@sousse
-ilu= , ,    .   . =+~            :        ::                 ────────────
-+vr=;     .    :;rCJQti:      :CXOaXu     ::, .              role   Cybersecurity · Full-stack dev
-~!i~:    ,     ;rtZQhQYv!=ljXYqUQm#wYJ. ,,. .,,.:,           edu    B.Sc. Computer Science, ISITCOM
-l-=-    .,~  ;;=!xtZhaZjzrtw*mdXXhM#Zf .::,..  ,,,           exp    Skyline · Tic GEEK
-zl:     ::  i~: ~zYZbqq0CJCm#poXppaqbc  .,,,,,::.
-i+==:  uffirtxrrtOhqqqdaYXJ0WWYXkdqdOJx  .,,,,:,.            langs  TypeScript · Python · Bash · Java
- -~+= uOXXUUX0kqmM*wwkZJCjLzhbaw*pbaba0z~  :,                web    Angular · NestJS · React · Node
-     Lhaakaodw*#MMqkOJfxx!+~lX0bbqmpdhaZt~ .,.               data   PostgreSQL · Docker · Linux
-    0hakhX0dwmqao0ZUvv+il~:::iokqw*qdbhoYfi .                sec    Nmap · Burp · Splunk · ATT&CK
-    Yafvjf0bpQOOjnccci;=+; :  xkbqqmmqbaZUfc
-      ~   -=nj!-+iv!-~~=~,::  -Ybdww*mwboZCji                loc    Sousse, Tunisia
-      +!::  -i~-: ;-; :        Jbqqmmm*mdaXUfi               site   ameenz7.me
-        UzJU+:              .:jQhpqwmm*mmdoOXCu
-        jc-=+        ..,,,, -nJZkdppwmmmmwphaQOUv:           ███ ███ ███ ███ ███ ███
-        --   .  .  ...,,, ifYQQoakqqwmm***wpdbkaQZnc:,..
-:        -     .....,,,, !Joabpqppwmmm*###*wwwwqpkj!.,,,,,
-:        ;    ..,,,,.   uuXobpqw*#*##MMM#MM#M#*on,.,,.,,,,
-:,       ;  ..,:,.      zhYYQbqmm**M*##MMMMbXu:.,,..,,,,,,
-::,                      awk0apww*MM#bOCu= ..,,,....,,,,,,
-:::,,                 .;  ;irvcccl~ ...,,,,.,,.....,,,,,,,
-::::::           .,:.,;.   ..,,,,,,,,,,.,,.....,,,,,,,,,,,
-::,,,,     ,   .:::,.:,    ...,,,,,,..,.....,,,,,,,,,,,,,,
-   ,   ,:    .::::, .  ..  .,,,,,,,,.....,,,,,,.,,,,,,,,.,
- ,       ,, ,::::.  ...,.  .,,,..,.....,,,,,,,,,,,,,,,,,,,
+                                                ..... ...       ,
+                                  ,    .,,,,,,:,,.,....  ..            ;,
+                            , ,` .,::::::,,,,,,,,....      ...,,,,,:,,.;,
+        :  ,       , ,    .,.,:;;;;;;:,,,,,,,,,,,,,,,.... .   ....,..,,...
+ `  `,:, ~--:,~,:: ~,; .:;;;;;;;::::,,.,,::,:::,,.....              ..,,,,,.
+ `,::` ,:;;: ..,.,,,:::::;;:;;:::::,...,,:,,,,,,..      ...  ..       ...,,,,,
+ ,+::~:;~;: ..:::::;;;;;;;::::;:::::::,,,:,,,,..,,..       .         .,,,..:::,.
+-~,;::;+=:  ,  .:::;;;;::::::,,,::::::,,.,:::,.           .          ..,,::;:::::
+!:;-+=-+i-:   ,.,:,,:::,,:...    .,:;;:::,,,::. ..                 ....,,..,::;:,:,
+r:-!-=i=;;: :::: ,,.:,..,,.,=~-, ,,:;::::,.  .,                  .,,    ......,:;,::.
+x ll=+cn~:  , ,;,  ..   .:,. ,, .,::,,,....   .               ...        .....  .,:::
+i;l!lizli;, ;   :  .    ,,.   ...,, =il=~~,         .. ..            .,......    .:;;:
+i:=ixcvli-:, ,  ,    ...      `,  ;vCfZuQUu~:;      ....     lCLzffZCzv.,   .   ,:::;::,
+--liui!c-~,`    , . ...  :,   ,-,ixcjX0JhhY0f~~: :       , iL0tQb*wwdoUYx   .,,   ::::,...:,..
+ ,;=+v+i;;:      . ,:,   ,    ,-lcjCZQZhhaaQZjcvl==~cujUOJZm*CtOhm###wbfbc:. .,,:,,  ..,,::,.:;:,
+;!li=il==;,     ..,,.--. ;:,:;;+rLjCfLQZahoYQXxnj+cxjammq*qq*UQok#%B*waLmr,,,:;:;;:,,,,..   ,;:::,.
++cl+-;--;,;  .  ... i=,    ~;,~=:;!utCU0akkkXJfzf!uxCd**W*pkahzUYYO#BMoZb    ::::,,..... .,:;:.., .
+xxfu+l~, :,   ...` ;    ,v+:,,   =rfJYU0kqqdppOJLJXCtb#M*b*#!tkwwpoX%qZ#C-   .,,:::,,,:::::;;:.....
+-iuvu~: , ,.. `~ccic~=:i~cuvr+;-l!jUXOobbbq*m*aZCCOYXomWmpW0XXOoahhq*XmQxx!,   .:::,,::,,::::,.,.
+::i!=ii~i--   : ULLLLl-!LCLfu!rvLJ0okdwmwqwdba0QCZYCLtQWWW&ZJYXbW*qbq*QUXUJx-    .,::,,,:::,,..
+,  `=~-rrn,   ~JYYUUJfjtJCJJZakpppM#M***#pkaOUXYUCLCJjtpMmbdppm*mm*po0kbhQ0Zf=-,  .:;::,.
+ `, ,,; ,;~-;CkahoQ0oaoOOQbppqw#MMWWMwddobodXtCfLxvjnvrcOpftoddbkaQbqppbkhoOUJc~   .:::,
+         , -ooaakhabdkohhqwm*#M*WMM*wpphZOjUfzzuzc+==;~~lCoQbpwqwm**wbddhaaaOXtj=,  ,,::, :,
+          zkoQQ000YJ0kopppww#*qkpqbwhQoCfjjnl+v+l~~; ,;:-iLaahbwmw**mpppkkhkoQXJfc: ,:,,
+ ``      f*dddkdmpqaUtodpqMm*bkQOYCLfLJfrr!i--+iu+~;:;:`,,+Zhhqqpp***ppbpdkhoQXJLfnl ..
+  `      =bhhUrccnYJf0hkwwpQQ0QaCzvfnuiu!v+=-;il+,;:,,,   ,iQhbkpqpqwmmmmpdkaoXXUCjjv`
+`          ;ir!~   ;izxnCUYJnu!rvviri=;+i==-,-=~=---,~:`    jhahkqppmw##wqqphaQ0YJtfxc
+````         -+- .,,    i!unui~:,--+xjj!-:-i=+~;-:  ::`     itZqddqwmqq#**mmqbhoOXCLtzc
+```` `      ,r=c~, ,:, , ;i!+-~-:,, ,-~~~-;,:           .   =tohqwpqwmwmm##*mwdhoQXUULjn:
+,`         :,`~+l==!+=il+-;;=~;;,, ,:   ,    ,,        ... :vXQkkbqqqwm*qm#**mwdkaQXXYCtzi
+,,``      ,      UbftZ0ZYi:-,            ...      .....:. !t00oadwpqwmwmm****mmmqkaQ00ZXJLz=
+,,,,``           LJnz+i!un-,  . ....     .,..,,,,,,,,. ,:ljCYYaakpqwpqwmww**wmwmwpdbhoQQ0ZYUjl,
+,,,,,,``        ,:u!;     `     ...  .,.. .,.,:::,:,.:irvLULUXadbbdpqdwwwmmww*mmmmwpkhdahka0OZJn+-;
+:,,,,,,,,`    ``:`+i` :  .,,.....,  .,,,..,,:::,:, -cjCYOQOaaooQahpqpwwqmmmm##w***mppdpdbkkhoaQ0Zzxul::;,,,,,
+:::,,,,,,,,```,` ,:=, ,,....  ,,. .,...,,,,::::,.:lxL0oQakbdpbdbppqpwmwwmwm#*#MM#*mmwqqmwqpdpdbdknXYr,,,::::::,.
+:::::,,,,,,,`,,,``,! ;       . ..,,,,,,,:,,,,... -cCZOakkdbpm*mwpq****mm***###m#m###mwwmwmmwwqwbjv+.,,,,,,::,,,,
+::::,,,,,,,,,,``,,,;;:    ., ,,.,:,,,,::,,.    urinUZ0hkdpqwqwmm###m##**MWMMMWM#MWM#*WW#M***bJr,.,,,,,,,,,:,,:::
+::::,,,,,,,,,,,,,,,:~:    .,:,:;:,::::,.      ` aaLfCZ0abdpqpqmm***####*M##W#MWWM#WWWW&MqZz=..,,,,,,,,,,,,,,,,,,
+::::,,,,,,,,,,,,,,,::;   ::,.,::::,.   ``````,, +#paOLUZQhdwq**mm*#*#W#*#MM*#MMM#&MhOf!:..,,,,,,,,,,,,,,,,,:,,::
+::,,:::,,,,,,,,,,,,,,:,,   . .     `,,`,,``,,,,  x&wpkQZOQkpwwwm**#MW#MM#M#wbQCxl; ..,,,,,,,,,,,,,,,,,,::,:,:,,:
+:::,::,,,,,,,,,,,,,,,,,,,,,,`,,,,,,,,,`,,:,,  ::: rYahpbaaahbkdqwppaOXJxr=,..,,,,,,,,,,,,,,,,,,,,,,,,,:::::,,,::
+::::::::::,,,,,,,,,,,,,,,,,,,,,``,,,`,,` ., ,;;,   ...  ,---;;:,...,.,,,,,,,,,,,,,,,,,,,,,,,,,.,,,,,,,,,,,,,,,,,
+:::::::::::,,,,,,,,,,,,,,,,,,,,,,,, .,:::..:;;:  , ..,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,..,.,,,,,,,,,,,,:,,,,,,,
+:::::::::::::,,,,,,,,,,,,,,,,,,: .:::;;;..:;;:      ..,,,,,,,,:::::::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,:,,
+::,:::::,,,::,,,,,,,,,,,,,,,   ,:;;;;;:..:::,        .,.,,,,,,,,:,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,:::,,,,
+,,,,,,,,,,,,,,,,,,,,,,      .::;;;;;;:..,:,. ....    .,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,:,,,,,:::,,,,,
+
+
+ameen@sousse
+────────────
+role   Cybersecurity · Full-stack dev
+edu    B.Sc. Computer Science, ISITCOM
+exp    Skyline · Tic GEEK
+langs  TypeScript · Python · Bash · Java
+web    Angular · NestJS · React · Node
+sec    Nmap · Burp · Splunk · ATT&CK
+loc    Sousse, Tunisia
 ```
 
 <p align="center">
